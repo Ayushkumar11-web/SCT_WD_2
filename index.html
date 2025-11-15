@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultra Stopwatch & Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Dark / Light Mode -->
+    <button id="themeToggle">🌙</button>
+
+    <div class="container">
+
+        <h1 class="title">⏱ Ultra Stopwatch & Timer</h1>
+
+        <!-- Stopwatch Display -->
+        <div id="display" class="main-display">00:00:00.00</div>
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button onclick="startStopwatch()" class="btn start">Start</button>
+            <button onclick="pauseStopwatch()" class="btn pause">Pause</button>
+            <button onclick="resetStopwatch()" class="btn reset">Reset</button>
+            <button onclick="lapTime()" class="btn lap">Lap</button>
+            <button onclick="startVoiceCommand()" class="btn voice">🎤 Voice Command</button>
+
+        </div>
+
+        <!-- Countdown Timer UI -->
+        <h2>Countdown Timer</h2>
+        <div class="timer-inputs">
+            <input type="number" id="timerMinutes" placeholder="Minutes">
+            <input type="number" id="timerSeconds" placeholder="Seconds">
+        </div>
+        <button onclick="startTimer()" class="btn timer-start">Start Timer</button>
+
+        <h2>Laps</h2>
+        <ul id="laps"></ul>
+
+        <button onclick="exportPDF()" class="btn pdf">Export Laps to PDF</button>
+
+    </div>
+
+    <!-- Sound Effects -->
+    <audio id="lapSound" src="https://www.soundjay.com/buttons/sounds/button-16.mp3"></audio>
+    <audio id="alarmSound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
